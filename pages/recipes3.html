@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="../assets/css/css-reset.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <script defer src="../assets/js/script.js"></script>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../assets/img/logo_small_white.png"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navigation__wrapper">
+        <a href="../index.html"><img src="../assets/img/logo.png" alt="Logo" /></a>
+        <button class="burgerBTN" onclick="toggleMenu()">
+          <span class="burgerLine"></span>
+          <span class="burgerLine"></span>
+          <span class="burgerLine"></span>
+        </button>
+        <nav class="navigation-pagetop" id="menu">
+          <a onclick="toggleMenu()" class="underline nav__link" href="../index.html"
+            >Start</a
+          >
+
+          <a
+            onclick="toggleMenu()"
+            class="underline nav__link"
+            href="../pages/recipes.html"
+            >Rezept des Tages</a
+          >
+
+          <a
+            onclick="toggleMenu()"
+            class="underline nav__link"
+            href="../pages/contact.html"
+            >Kontakt</a
+          >
+
+          <a onclick="toggleMenu()" class="underline" href="../pages/impressum.html"
+            >Impressum</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main class="content-wrapper">
+      <section class="hero__section">
+        <h1>Schweinebraten de Provence</h1>
+        <img
+          src="../assets/img/schweinebraten.jpg"
+          alt="Bild eines leckeren Schweinebraten de Provence, fertig zubereitet"
+          class="recipe__img"
+        />
+        <div class="tag__wrapper">
+          <span
+            ><img src="../assets/img/icons/clock-regular.svg" alt="" />150
+            Min</span
+          >
+
+          <span
+            ><img
+              src="../assets/img/icons/brain-solid.svg"
+              alt=""
+            />Medium</span
+          >
+
+          <span>
+            <img
+              src="../assets/img/icons/calendar-alt-regular.svg"
+              alt=""
+            />20.02.26
+          </span>
+        </div>
+      </section>
+      <section class="calculator__section">
+        <div class="calculator-input">
+          <p>Zutaten für:</p>
+          <form>
+            <input
+              type="number"
+              min="1"
+              value="4"
+              placeholder="Anzahl der Portionen"
+              alt="Inputfeld zur Newsletteranmeldung"
+            />
+            <a class="calculator__submit__btn" href="#"> Portionen </a>
+          </form>
+        </div>
+        <table>
+          <tr>
+            <td>800g</td>
+            <td>Schweinerücken</td>
+          </tr>
+          <tr>
+            <td>250ml</td>
+            <td>Rotweinessig</td>
+          </tr>
+          <tr>
+            <td>250ml</td>
+            <td>Rotwein, trocken</td>
+          </tr>
+          <tr>
+            <td>250ml</td>
+            <td>Wasser</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Lorbeerblätter</td>
+          </tr>
+          <tr>
+            <td>25</td>
+            <td>Pfefferkörner</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Zwiebeln, rot</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Karotte</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Lauchstange</td>
+          </tr>
+          <tr>
+            <td>2 EL</td>
+            <td>Olivenöl</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Knoblauchzehen</td>
+          </tr>
+          <tr>
+            <td>2 TL</td>
+            <td>Kräuter de Provence</td>
+          </tr>
+          <tr>
+            <td>1/2 TL</td>
+            <td>Schwarzer Pfeffer</td>
+          </tr>
+          <tr>
+            <td>1 TL</td>
+            <td>Senf</td>
+          </tr>
+          <tr>
+            <td>125ml</td>
+            <td>Gemüsebrühe</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Thymianzweige</td>
+          </tr>
+        </table>
+      </section>
+      <section class="preparation__section">
+        <h2>Zubereitung</h2>
+        <div class="tag__wrapper">
+          <span
+            ><img src="../assets/img/icons/clock-regular.svg" alt="" />ca. 150
+            Minuten</span
+          >
+        </div>
+        <p>
+          Fleisch waschen, trockentupfen. Zwiebeln in Ringe, Karotte und Lauch
+          putzen und kleinschneiden. Essig, Wein und Wasser mit Lorbeerblättern,
+          Pfefferkörnern und kleingeschnittenem Gemüse aufko­chen. In den
+          erkalteten Sud das Fleisch über Nacht einlegen.
+        </p>
+        <p>
+          Dann Fleisch abtropfen lassen. Öl, zerdrückten Knoblauch und Gewürze
+          gut verrühren. Den Braten damit bestreichen, in einen Bräter legen.
+          Die restliche Öl-Kräutermischung, Brühe und 1/8 l durchge­seihte
+          Marinade zugießen. Thymianzweige hineingeben. Im vorgeheizten Ofen bei
+          200ºC 90 Minuten, dann nochmals 15 Minuten bei 240ºC braten.
+        </p>
+        <p>
+          Fleisch herausnehmen, Fond abseihen, wenn nötig, entfet­ten. Nach
+          Belieben den Fond mit Mehl oder Speisestärke andicken.
+        </p>
+        <p>Guten Appetit!</p>
+      </section>
+      <address>
+        <h3>Rezept erstellt von:</h3>
+        <span class="author"
+          ><img
+            class="author__img"
+            src="../assets/img/profile.png"
+            alt="Profilbild des Autos"
+          />Basti</span
+        >
+      </address>
+    </main>
+    <footer>
+      <div class="footer__wrapper">
+        <img
+          onclick="window.location.href = '../index.html'"
+          class="footer-logo"
+          src="../assets/img/logo_white.png"
+          alt="Kochwelt Logo"
+        />
+
+        <img
+          onclick="window.location.href = '../index.html'"
+          class="footer-logo-small"
+          src="../assets/img/logo_small_white.png"
+          alt="Kochwelt Logo Small"
+        />
+
+        <div class="footer-links-group">
+          <ul class="footer-links">
+            <li><a href="../pages/datenschutz.html">Datenschutz</a></li>
+            <li><a href="../pages/impressum.html">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com">
+            <img src="../assets/img/facebook.svg" alt="Facebook" />
+            Facebook
+          </a>
+          <a href="https://www.instagram.com">
+            <img src="../assets/img/instagram.svg" alt="Instagram" />
+            Instagram</a
+          >
+          <a href="https://www.twitter.com">
+            <img src="../assets/img/twitter.svg" alt="Twitter" />
+            Twitter</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

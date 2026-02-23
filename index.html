@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./assets/css/css-reset.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script defer src="./assets/js/script.js"></script>
+    <title>Kochwelt</title>
+
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="./assets/img/logo_small_white.png"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navigation__wrapper">
+        <a href="./index.html"><img src="./assets/img/logo.png" alt="Logo" /></a>
+        <button class="burgerBTN" onclick="toggleMenu()">
+          <span class="burgerLine"></span>
+          <span class="burgerLine"></span>
+          <span class="burgerLine"></span>
+        </button>
+        <nav class="navigation-pagetop" id="menu">
+          <a onclick="toggleMenu()" class="underline nav__link" href="./index.html"
+            >Start</a
+          >
+
+          <a
+            onclick="toggleMenu()"
+            class="underline nav__link"
+            href="./pages/recipes.html"
+            >Rezept des Tages</a
+          >
+
+          <a
+            onclick="toggleMenu()"
+            class="underline nav__link"
+            href="./pages/contact.html"
+            >Kontakt</a
+          >
+
+          <a onclick="toggleMenu()" class="underline" href="./pages/impressum.html"
+            >Impressum</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content-->
+    <main>
+      <section class="section__highlight-recipe">
+        <div class="highlight-recipe__wrapper">
+          <img
+            src="./assets/img/Frittata.jpg"
+            alt="Bild eines noch nicht gebackenen französischen Croissants"
+          />
+          <div class="highlight-recipe">
+            <h2>Frittata mit Gemüse</h2>
+            <p>
+              Die Gemüse-Frittata ist ein herzhaftes italienisches
+              Pfannengericht aus luftig gestocktem Ei und buntem, saisonalem
+              Gemüse. Verfeinert mit Kräutern und Käse, überzeugt sie als
+              schnelles, gesundes Low-Carb-Gericht, das warm oder kalt
+              gleichermaßen schmeckt. Sie ist zudem ideal, um übrige Gemüsereste
+              kreativ und schmackhaft zu verwerten.
+            </p>
+            <a href="./pages/recipes.html" class="highlight-recipe__btn"
+              >Rezept öffnen</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section__recipe-gallery">
+        <div class="recipe-gallery__content">
+          <h2>Lust auf was Neues? Lass dich inspirieren!</h2>
+          <div class="recipe-gallery__wrapper">
+            <a href="./pages/recipes1.html"
+              ><div class="recipe-gallery__item">
+                <img
+                  src="./assets/img/mutzen.jpg"
+                  alt="Bild von frisch gebackenen Mutzen"
+                />
+                <h3>Leckere Mutzen aus dem Norden</h3>
+              </div></a
+            >
+            <a href="./pages/recipes2.html"
+              ><div class="recipe-gallery__item">
+                <img
+                  src="./assets/img/lauchquiche.jpg"
+                  alt="Bild einer schmackhaften Lauchquiche"
+                />
+                <h3>Lauchquiche ála Mama</h3>
+              </div></a
+            >
+            <a href="./pages/recipes3.html"
+              ><div class="recipe-gallery__item">
+                <img
+                  src="./assets/img/schweinebraten.jpg"
+                  alt="Bild eines Schweinebratens de Provence"
+                />
+                <h3>Schweinebraten de Provence</h3>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section__additional-info">
+        <h2>Pfanne oder Wok - Was ist besser?</h2>
+        <div class="additional-info__content">
+          <p>
+            Du möchtest ein neues Rezept ausprobieren und fragst dich, ob Wok
+            oder Pfanne besser geeignet ist? Beide unterscheiden sich vor allem
+            in der Hitzeverteilung und Anwendung. Im Wok liegt die höchste
+            Temperatur im Zentrum. Er eignet sich ideal für schnelles Anbraten
+            mit wenig Öl, wobei die Zutaten ständig bewegt werden müssen. So
+            bleiben Gemüse und Fleisch knackig und garen gleichmäßig.<br /><br />
+            In der Pfanne verteilt sich die Wärme gleichmäßiger, sodass weniger
+            Rühren nötig ist. Sie ist ideal zum Braten, Schmoren und Dünsten,
+            etwa für Fleisch oder Bratkartoffeln.<br /><br />
+            Für schnelle Gerichte empfiehlt sich der Wok, für längere Garzeiten
+            die Pfanne. Achte auch auf die Eignung für deinen Herd.
+          </p>
+          <img
+            src="./assets/img/pan.jpg"
+            alt="Bild einer Wokpfanne - Gefüllt mit frischen Gemüse"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer__wrapper">
+        <img
+          onclick="window.location.href = './index.html'"
+          class="footer-logo"
+          src="./assets/img/logo_white.png"
+          alt="Kochwelt Logo"
+        />
+
+        <img
+          onclick="window.location.href = './index.html'"
+          class="footer-logo-small"
+          src="./assets/img/logo_small_white.png"
+          alt="Kochwelt Logo Small"
+        />
+
+        <div class="footer-links-group">
+          <ul class="footer-links">
+            <li><a href="./pages/datenschutz.html">Datenschutz</a></li>
+            <li><a href="./pages/impressum.html">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com">
+            <img src="./assets/img/facebook.svg" alt="Facebook" />
+            Facebook
+          </a>
+          <a href="https://www.instagram.com">
+            <img src="./assets/img/instagram.svg" alt="Instagram" />
+            Instagram</a
+          >
+          <a href="https://www.twitter.com">
+            <img src="./assets/img/twitter.svg" alt="Twitter" />
+            Twitter</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
